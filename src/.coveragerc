@@ -1,9 +1,9 @@
 [run]
 source =
   ./odoo/addons
-dynamic_context = test_function
 branch = True
 parallel = True
+# dynamic_context = test_function
 
 [report]
 omit =
