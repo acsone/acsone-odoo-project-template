@@ -96,6 +96,7 @@ push-pot:
 
 .build-publish-image:
   extends: .build-publish-image-buildkit-localpods
+  allow_failure: false
 
 build-dependencies-image:
   extends: .build-publish-image
