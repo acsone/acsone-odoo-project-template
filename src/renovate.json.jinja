@@ -2,5 +2,6 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:best-practices", ":enablePreCommit", ":prConcurrentLimit20"],
   "enabledManagers": ["pre-commit", "kustomize"],
-  "baseBranchPatterns": ["{{ main_branch_name }}"{% if deploy_branch %}, "deploy"{% endif %}]
+  "baseBranchPatterns": ["{{ main_branch_name }}"{% if deploy_branch %}, "deploy"{% endif %}],
+  "minimumReleaseAge": "5 days"
 }
