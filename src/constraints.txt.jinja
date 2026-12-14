@@ -1,4 +1,4 @@
-# This file should contain only git references
+# This file should contain only git references and forbidden packages
 
 odoo @ git+https://github.com/acsone/odoo.git@{{ odoo_series }}-{{ project_trigram }}_master
 {%- if odoo_enterprise %}
@@ -14,3 +14,6 @@ odoo-addons-enterprise @ git+ssh://git@github.com/acsone/enterprise.git@{{ odoo_
 {%- else %}
 # odoo-addon-{addon} @ git+https://github.com/OCA/{oca-project}.git@refs/pull/NNN/head#subdirectory={addon}
 {%- endif %}
+
+# forbidden packages
+orjson<0
