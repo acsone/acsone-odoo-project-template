@@ -23,6 +23,11 @@ repos:
           .bumpversion.cfg
         language: fail
         files: '^\.bumpversion\.cfg$'
+      - id: forbid-orjson-in-requirements
+        name: orjson is forbidden in requirements
+        entry: '(?i)^orjson([^\w.-]|$)'
+        language: pygrep
+        files: '^requirements.*\.txt$'
   - repo: https://github.com/oca/maintainer-tools
     rev: b8311a95009805a6e5593f0390f52c0fa350117f
     hooks:

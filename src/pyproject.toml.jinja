@@ -164,6 +164,7 @@ select = [
   "T20", # flake8-print
   "UP", # pyupgrade
   "S", # flake8-bandit
+  "TID251", # flake8-tidy-imports banned-api
   "W", # pycodestyle warnings
 ]
 ignore = [
@@ -174,6 +175,9 @@ ignore = [
 [tool.ruff.lint.per-file-ignores]
 "__init__.py" = ["F401", "I001"]  # ignore unused and unsorted imports in __init__.py
 "__manifest__.py" = ["B018"]  # useless expression
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"orjson".msg = "orjson is forbidden: use json from the standard library"
 
 [tool.ruff.lint.isort]
 section-order = ["future", "standard-library", "third-party", "odoo", "odoo-addons", "first-party", "local-folder"]
